@@ -1,0 +1,975 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-04-16",
+  "metadata": {
+    "appName": "FirstStep Travel Assistant",
+    "description": "Your first hour in a new country, simplified.",
+    "totalCountries": 13,
+    "supportedFeatures": [
+      "sim_card_info",
+      "transport_info",
+      "payment_info",
+      "emergency_info",
+      "local_phrases",
+      "taxi_apps",
+      "currency_conversion"
+    ]
+  },
+  "countries": [
+    {
+      "name": "Japan",
+      "code": "JP",
+      "currency": {
+        "code": "JPY",
+        "name": "Japanese Yen",
+        "symbol": "¥",
+        "rate": 154.5
+      },
+      "language": "Japanese",
+      "langCode": "ja",
+      "emergency": {
+        "police": "110",
+        "ambulance": "119",
+        "fire": "119",
+        "tourist": "03-3501-8431"
+      },
+      "helpMe": {
+        "local": "助けてください",
+        "pronounce": "Tasukete kudasai"
+      },
+      "phrases": [
+        { "en": "Hello", "local": "こんにちは", "pronounce": "Konnichiwa" },
+        { "en": "Thank you", "local": "ありがとう", "pronounce": "Arigatou" },
+        { "en": "Excuse me", "local": "すみません", "pronounce": "Sumimasen" },
+        { "en": "How much?", "local": "いくらですか？", "pronounce": "Ikura desu ka?" },
+        { "en": "Where is…?", "local": "どこですか？", "pronounce": "Doko desu ka?" }
+      ],
+      "taxi": [
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" },
+        { "name": "GO Taxi", "icon": "local-app", "url": "https://go.goinc.jp", "deepLink": "gotaxi://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Buy a tourist SIM at the airport (Bic Camera counters or vending machines)",
+            "🏪 Convenience stores (7-Eleven) also sell prepaid SIM cards",
+            "📶 Pocket WiFi rental is very popular – reserve online before arrival",
+            "💡 Most plans cost ¥3,000–5,000 for 7–14 days with ~3GB data"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚃 Narita Express (N'EX) or Skyliner connects to central Tokyo (~60 min)",
+            "🚌 Limousine Bus goes directly to major hotels",
+            "🚕 Taxis are safe but expensive (¥20,000+ from Narita to Tokyo)",
+            "💳 Get a Suica or Pasmo IC card at the station for easy transport"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💴 Japan is still cash-heavy – withdraw Yen at 7-Eleven or Post Office ATMs",
+            "💳 IC cards (Suica/Pasmo) work for trains, buses, and many stores",
+            "📱 Some places accept PayPay, but coverage varies",
+            "🏧 International cards work at most ATMs in convenience stores"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Police: 110 | Ambulance/Fire: 119",
+            "🏥 Tourist helpline: 03-3501-8431 (English available)",
+            "📲 Download the Safety Tips app by Japan government",
+            "🏨 Keep your hotel address written in Japanese for taxi drivers"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thailand",
+      "code": "TH",
+      "currency": {
+        "code": "THB",
+        "name": "Thai Baht",
+        "symbol": "฿",
+        "rate": 35.8
+      },
+      "language": "Thai",
+      "langCode": "th",
+      "emergency": {
+        "police": "191",
+        "ambulance": "1669",
+        "fire": "199",
+        "tourist": "1155"
+      },
+      "helpMe": {
+        "local": "ช่วยด้วย",
+        "pronounce": "Chuay duay"
+      },
+      "phrases": [
+        { "en": "Hello", "local": "สวัสดี", "pronounce": "Sawadee" },
+        { "en": "Thank you", "local": "ขอบคุณ", "pronounce": "Khop khun" },
+        { "en": "How much?", "local": "เท่าไหร่", "pronounce": "Thao rai?" },
+        { "en": "Where is…?", "local": "อยู่ที่ไหน", "pronounce": "Yoo tee nai?" },
+        { "en": "Yes / No", "local": "ใช่ / ไม่ใช่", "pronounce": "Chai / Mai chai" }
+      ],
+      "taxi": [
+        { "name": "Grab", "icon": "local-app", "url": "https://www.grab.com", "deepLink": "grab://" },
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Buy a tourist SIM at airport booths (AIS, DTAC, or TrueMove)",
+            "💰 Tourist SIM packages start from ฿299 for 7 days with unlimited data",
+            "📄 You'll need your passport to register the SIM",
+            "📶 4G/5G coverage is excellent across Thailand"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚃 Airport Rail Link to central Bangkok (~30 min, ฿45)",
+            "🚕 Official metered taxi from Level 1 – insist on meter!",
+            "📱 Use Grab app (like Uber) for reliable rides",
+            "🚌 Airport bus available but slower during rush hours"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💵 Exchange money at SuperRich or airport exchange booths",
+            "📱 Grab Pay and PromptPay are widely used",
+            "🏧 ATMs charge ฿220 foreign fee per withdrawal",
+            "💳 Credit cards accepted at malls and hotels, less at street stalls"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Police: 191 | Ambulance: 1669 | Fire: 199",
+            "📞 Tourist Police: 1155 (English, 24/7)",
+            "🏥 Bumrungrad Hospital has great English-speaking services",
+            "⚠️ Be cautious of scams targeting tourists near popular temples"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "code": "IN",
+      "currency": {
+        "code": "INR",
+        "name": "Indian Rupee",
+        "symbol": "₹",
+        "rate": 83.5
+      },
+      "language": "Hindi",
+      "langCode": "hi",
+      "emergency": {
+        "police": "100",
+        "ambulance": "102",
+        "fire": "101",
+        "tourist": "1363"
+      },
+      "helpMe": {
+        "local": "मदद कीजिए!",
+        "pronounce": "Madad keejiye!"
+      },
+      "phrases": [
+        { "en": "Hello", "local": "नमस्ते", "pronounce": "Namaste" },
+        { "en": "Thank you", "local": "धन्यवाद", "pronounce": "Dhanyavaad" },
+        { "en": "How much?", "local": "कितने का है?", "pronounce": "Kitne ka hai?" },
+        { "en": "Where is…?", "local": "कहाँ है?", "pronounce": "Kahaan hai?" },
+        { "en": "Water", "local": "पानी", "pronounce": "Paani" }
+      ],
+      "taxi": [
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" },
+        { "name": "Ola", "icon": "local-app", "url": "https://www.olacabs.com", "deepLink": "olacabs://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Jio or Airtel SIM available at airport counters",
+            "📄 You need passport + passport photo + biometric verification",
+            "⏳ Activation can take 2–24 hours – plan accordingly",
+            "📶 Jio offers affordable prepaid data plans (~₹249 for 28 days)"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚃 Delhi Metro Airport Express connects to New Delhi station",
+            "🚕 Prepaid taxi counters inside arrivals (fixed prices, safe)",
+            "📱 Use Ola or Uber apps for reliable rides",
+            "⚠️ Avoid unofficial touts – use only official transport"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "📱 UPI (Google Pay, PhonePe) is the most popular payment method",
+            "🏧 ATMs widely available – SBI & HDFC are reliable options",
+            "💵 Keep small denomination notes for auto-rickshaws & street food",
+            "💳 Cards accepted at malls, hotels, and most restaurants"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Police: 100 | Ambulance: 102 | Fire: 101",
+            "📞 Tourist helpline: 1363 (multilingual)",
+            "👩 Women's helpline: 1091",
+            "📲 Download '112 India' app for one-tap emergency calling"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South Korea",
+      "code": "KR",
+      "currency": {
+        "code": "KRW",
+        "name": "Korean Won",
+        "symbol": "₩",
+        "rate": 1340
+      },
+      "language": "Korean",
+      "langCode": "ko",
+      "emergency": {
+        "police": "112",
+        "ambulance": "119",
+        "fire": "119",
+        "tourist": "1330"
+      },
+      "helpMe": {
+        "local": "도와주세요!",
+        "pronounce": "Dowajuseyo!"
+      },
+      "phrases": [
+        { "en": "Hello", "local": "안녕하세요", "pronounce": "Annyeonghaseyo" },
+        { "en": "Thank you", "local": "감사합니다", "pronounce": "Gamsahamnida" },
+        { "en": "How much?", "local": "얼마예요?", "pronounce": "Eolmayeyo?" },
+        { "en": "Where is…?", "local": "어디예요?", "pronounce": "Eodiyeyo?" },
+        { "en": "Excuse me", "local": "실례합니다", "pronounce": "Sillyehamnida" }
+      ],
+      "taxi": [
+        { "name": "Kakao T", "icon": "local-app", "url": "https://www.kakaomobility.com", "deepLink": "kakaot://" },
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Rent a SIM or pocket WiFi at Incheon Airport (KT, SK Telecom)",
+            "🏪 SIM cards also available at CU/GS25 convenience stores",
+            "💰 Tourist SIM costs ~₩22,000 for 5 days unlimited data",
+            "📶 Korea has one of the fastest 5G networks in the world"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚃 AREX (Airport Express) to Seoul Station (~43 min, ₩9,500)",
+            "🚌 Limousine bus to major city areas (~60–90 min)",
+            "🚕 International taxi (orange) drivers speak basic English",
+            "💳 Get a T-money card for all public transport"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💳 Korea is nearly cashless – credit cards accepted everywhere",
+            "📱 KakaoPay and Naver Pay are popular mobile payments",
+            "🏧 Global ATMs at convenience stores for cash withdrawal",
+            "💵 Keep some cash for traditional markets and small vendors"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Police: 112 | Ambulance/Fire: 119",
+            "📞 Tourist helpline: 1330 (English, 24/7)",
+            "📲 Download 'Emergency Ready App' by Korea Tourism",
+            "🏥 Major hospitals have international clinics with English support"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "code": "US",
+      "currency": {
+        "code": "USD",
+        "name": "US Dollar",
+        "symbol": "$",
+        "rate": 1
+      },
+      "language": "English",
+      "langCode": "en",
+      "emergency": {
+        "police": "911",
+        "ambulance": "911",
+        "fire": "911",
+        "tourist": "N/A"
+      },
+      "helpMe": {
+        "local": "Help me!",
+        "pronounce": "Help me!"
+      },
+      "phrases": [
+        { "en": "Emergency", "local": "Call 911", "pronounce": "Call nine-one-one" },
+        { "en": "Thank you", "local": "Thank you", "pronounce": "Thank you" },
+        { "en": "Where is…?", "local": "Where is…?", "pronounce": "Where is...?" },
+        { "en": "How much?", "local": "How much?", "pronounce": "How much?" },
+        { "en": "Taxi", "local": "I need a taxi", "pronounce": "I need a taxi" }
+      ],
+      "taxi": [
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" },
+        { "name": "Lyft", "icon": "local-app", "url": "https://www.lyft.com", "deepLink": "lyft://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Buy a prepaid SIM at airport kiosks (T-Mobile, AT&T)",
+            "🏪 Walmart, Target, and Best Buy sell affordable prepaid plans",
+            "📶 T-Mobile offers tourist SIM plans starting at $30 for 3 weeks",
+            "💡 Make sure your phone supports US LTE bands"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "📱 Use Uber or Lyft app for reliable, metered rides",
+            "🚃 Many airports have rail/metro connections to downtown",
+            "🚌 Shared shuttle services available at major airports",
+            "🚕 Official taxis available at ground transport – use the taxi stand"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💳 Credit/debit cards accepted virtually everywhere",
+            "📱 Apple Pay and Google Pay widely accepted",
+            "💵 Keep some cash for tips (15–20% at restaurants is customary)",
+            "🏧 ATMs available at banks, gas stations, and convenience stores"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Emergency (Police/Ambulance/Fire): 911",
+            "📞 Non-emergency police: varies by city (311 in many cities)",
+            "🏥 Walk-in clinics (Urgent Care) for non-critical medical needs",
+            "⚠️ Hospital visits can be very expensive – ensure you have travel insurance"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "code": "GB",
+      "currency": {
+        "code": "GBP",
+        "name": "British Pound",
+        "symbol": "£",
+        "rate": 0.79
+      },
+      "language": "English",
+      "langCode": "en",
+      "emergency": {
+        "police": "999",
+        "ambulance": "999",
+        "fire": "999",
+        "tourist": "N/A"
+      },
+      "helpMe": {
+        "local": "Help me!",
+        "pronounce": "Help me!"
+      },
+      "phrases": [
+        { "en": "Emergency", "local": "Call 999", "pronounce": "Call triple-nine" },
+        { "en": "Thank you", "local": "Thank you / Cheers", "pronounce": "Cheers" },
+        { "en": "Where is…?", "local": "Where is…?", "pronounce": "Where is...?" },
+        { "en": "Tube", "local": "Underground / Tube", "pronounce": "The Tube" },
+        { "en": "How much?", "local": "How much is it?", "pronounce": "How much is it?" }
+      ],
+      "taxi": [
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" },
+        { "name": "FREE NOW", "icon": "local-app", "url": "https://www.free-now.com", "deepLink": "freenow://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Buy SIM from WHSmith, Carphone Warehouse at airports",
+            "🏪 Giffgaff, Three, or EE offer great tourist plans",
+            "💰 Plans from £10 for 30 days with plenty of data",
+            "📶 5G available in major cities"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚃 Heathrow Express to Paddington (15 min, £25)",
+            "🚇 Piccadilly Line (Tube) is cheaper (~£5, ~60 min)",
+            "🚌 National Express coaches are the budget option",
+            "💳 Get an Oyster card or use contactless for all London transport"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💳 UK is nearly cashless – contactless payments everywhere",
+            "📱 Apple Pay / Google Pay widely accepted",
+            "🏧 ATMs (cashpoints) available – avoid ones that charge fees",
+            "💵 Some small markets and pubs may prefer cash"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Emergency (Police/Ambulance/Fire): 999 or 112",
+            "📞 Non-emergency police: 101",
+            "🏥 NHS walk-in centres for non-emergencies",
+            "💡 EU/EEA visitors can use EHIC/GHIC card for medical treatment"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UAE",
+      "code": "AE",
+      "currency": {
+        "code": "AED",
+        "name": "UAE Dirham",
+        "symbol": "د.إ",
+        "rate": 3.67
+      },
+      "language": "Arabic",
+      "langCode": "ar",
+      "emergency": {
+        "police": "999",
+        "ambulance": "998",
+        "fire": "997",
+        "tourist": "800-POLICE"
+      },
+      "helpMe": {
+        "local": "!ساعدوني",
+        "pronounce": "Sa'idooni!"
+      },
+      "phrases": [
+        { "en": "Hello", "local": "مرحبا", "pronounce": "Marhaba" },
+        { "en": "Thank you", "local": "شكراً", "pronounce": "Shukran" },
+        { "en": "How much?", "local": "بكم؟", "pronounce": "Bikam?" },
+        { "en": "Where is…?", "local": "وين؟", "pronounce": "Wayn?" },
+        { "en": "Water", "local": "ماء", "pronounce": "Maa" }
+      ],
+      "taxi": [
+        { "name": "Careem", "icon": "local-app", "url": "https://www.careem.com", "deepLink": "careem://" },
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Etisalat or du SIM cards available at airport arrivals",
+            "📄 You need your passport to register the SIM",
+            "💰 Tourist SIM with 2GB data from AED 55",
+            "📶 VoIP apps (WhatsApp calls, FaceTime) may be restricted"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚃 Dubai Metro Red Line connects DXB Airport to the city",
+            "🚕 Official RTA taxis available at all terminals (metered)",
+            "📱 Careem and Uber apps work well in UAE",
+            "💳 Use Nol card for metro, bus, and water bus transport"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💳 Cards widely accepted – contactless works at most places",
+            "💵 Keep some cash for souks (traditional markets) & smaller shops",
+            "🏧 ATMs widely available in malls and metro stations",
+            "📱 Apple Pay supported at most retailers"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Police: 999 | Ambulance: 998 | Fire: 997",
+            "📞 Tourist Security: 800-POLICE (800-764523)",
+            "⚖️ Respect local laws – dress modestly, no public intoxication",
+            "🏥 Government hospitals provide emergency care to all visitors"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "France",
+      "code": "FR",
+      "currency": {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€",
+        "rate": 0.92
+      },
+      "language": "French",
+      "langCode": "fr",
+      "emergency": {
+        "police": "17",
+        "ambulance": "15",
+        "fire": "18",
+        "tourist": "112"
+      },
+      "helpMe": {
+        "local": "Aidez-moi !",
+        "pronounce": "Eh-day mwah!"
+      },
+      "phrases": [
+        { "en": "Hello", "local": "Bonjour", "pronounce": "Bon-zhoor" },
+        { "en": "Thank you", "local": "Merci", "pronounce": "Mehr-see" },
+        { "en": "How much?", "local": "Combien ?", "pronounce": "Kom-bee-en?" },
+        { "en": "Where is…?", "local": "Où est… ?", "pronounce": "Oo eh...?" },
+        { "en": "Excuse me", "local": "Excusez-moi", "pronounce": "Ex-koo-zay mwah" }
+      ],
+      "taxi": [
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" },
+        { "name": "FREE NOW", "icon": "local-app", "url": "https://www.free-now.com", "deepLink": "freenow://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Buy from Orange, SFR, or Bouygues at airport shops",
+            "🏪 Tabac shops and supermarkets also sell prepaid SIMs",
+            "💰 Prepaid plans from €10 with plenty of data",
+            "📶 EU roaming rules apply if you have an EU SIM"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚃 RER B from CDG to central Paris (~35 min, €11.45)",
+            "🚌 Roissybus to Opéra (~60 min, €16.60)",
+            "🚕 Official taxis: fixed fare to Paris (€55 Right Bank, €62 Left Bank)",
+            "💳 Buy a Navigo Easy card for metro/bus travel"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💳 Carte Bancaire (CB) and Visa widely accepted",
+            "📱 Contactless payments very common under €50",
+            "💵 Keep some cash for bakeries, markets, and small cafés",
+            "🏧 Use bank ATMs to avoid high fees (avoid Euronet)"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Police: 17 | SAMU (Medical): 15 | Fire: 18 | EU: 112",
+            "📞 112 works from any phone, even without SIM",
+            "🏥 French hospitals provide excellent emergency care",
+            "⚠️ Watch for pickpockets in metro and tourist areas"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Australia",
+      "code": "AU",
+      "currency": {
+        "code": "AUD",
+        "name": "Australian Dollar",
+        "symbol": "A$",
+        "rate": 1.55
+      },
+      "language": "English",
+      "langCode": "en",
+      "emergency": {
+        "police": "000",
+        "ambulance": "000",
+        "fire": "000",
+        "tourist": "131-444"
+      },
+      "helpMe": {
+        "local": "Help me!",
+        "pronounce": "Help me!"
+      },
+      "phrases": [
+        { "en": "Emergency", "local": "Call 000", "pronounce": "Call triple-zero" },
+        { "en": "Thank you", "local": "Thanks / Ta", "pronounce": "Ta" },
+        { "en": "Bathroom", "local": "Toilet / Loo", "pronounce": "Loo" },
+        { "en": "How much?", "local": "How much?", "pronounce": "How much?" },
+        { "en": "Hello", "local": "G'day!", "pronounce": "Guh-day" }
+      ],
+      "taxi": [
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" },
+        { "name": "DiDi", "icon": "local-app", "url": "https://www.didiglobal.com", "deepLink": "didi://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Telstra, Optus, or Vodafone SIM at airport or any convenience store",
+            "📄 ID verification required (passport)",
+            "💰 Prepaid plans from A$30 for 28 days with ~40GB data",
+            "📶 Telstra has the best rural coverage"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚃 Sydney: Airport Link train to Central (~15 min, A$19)",
+            "🚌 SkyBus available in Melbourne (~30 min, A$20)",
+            "📱 Uber and DiDi are widely available",
+            "💳 Get an Opal card (Sydney) or myki (Melbourne) for public transport"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💳 Tap-and-go contactless payments accepted nearly everywhere",
+            "📱 Apple Pay and Google Pay widely used",
+            "🏧 ATMs at every corner – most accept international cards",
+            "💵 Cash rarely needed except at markets and small shops"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Emergency: 000 (or 112 from mobile)",
+            "📞 Non-emergency police: 131-444",
+            "🏥 Emergency wards handle all emergencies regardless of insurance",
+            "☀️ Slip-Slop-Slap: sun protection is essential (UV is intense!)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Singapore",
+      "code": "SG",
+      "currency": {
+        "code": "SGD",
+        "name": "Singapore Dollar",
+        "symbol": "S$",
+        "rate": 1.35
+      },
+      "language": "English",
+      "langCode": "en",
+      "emergency": {
+        "police": "999",
+        "ambulance": "995",
+        "fire": "995",
+        "tourist": "1800-736-2000"
+      },
+      "helpMe": {
+        "local": "Help me!",
+        "pronounce": "Help me!"
+      },
+      "phrases": [
+        { "en": "Hello", "local": "Hello / Ni hao", "pronounce": "Nee how" },
+        { "en": "Thank you", "local": "Thank you / Xie xie", "pronounce": "Shye shye" },
+        { "en": "How much?", "local": "How much ah?", "pronounce": "How much ah?" },
+        { "en": "Delicious", "local": "Shiok!", "pronounce": "Shee-oak" },
+        { "en": "Can?", "local": "Can or not?", "pronounce": "Can or not?" }
+      ],
+      "taxi": [
+        { "name": "Grab", "icon": "local-app", "url": "https://www.grab.com", "deepLink": "grab://" },
+        { "name": "ComfortDelGro", "icon": "local-app", "url": "https://www.cdgtaxi.com.sg", "deepLink": "cdgtaxi://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Singtel, StarHub, M1 tourist SIM at Changi Airport",
+            "🏪 Also available at 7-Eleven and Cheers stores",
+            "💰 Tourist SIM from S$15 for 7 days with 100GB data",
+            "📶 One of the best 5G networks in the world"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚃 MRT (Mass Rapid Transit) – fast and cheap to city (~30 min)",
+            "🚕 Taxi or Grab from airport (~S$25-40 to city)",
+            "📱 Grab is the go-to ride-hailing app",
+            "💳 Get an EZ-link card for MRT and bus rides"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💳 Cards and contactless accepted almost everywhere",
+            "📱 GrabPay, PayLah!, and PayNow are widely used",
+            "💵 Keep some cash for hawker centres (food courts)",
+            "🏧 ATMs available at banks and MRT stations"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Police: 999 | Ambulance/Fire: 995",
+            "📞 Tourist Helpline: 1800-736-2000",
+            "⚖️ Strict laws – no chewing gum, no littering, no jaywalking fines",
+            "🏥 Excellent healthcare but can be expensive – ensure you have insurance"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Germany",
+      "code": "DE",
+      "currency": {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€",
+        "rate": 0.92
+      },
+      "language": "German",
+      "langCode": "de",
+      "emergency": {
+        "police": "110",
+        "ambulance": "112",
+        "fire": "112",
+        "tourist": "112"
+      },
+      "helpMe": {
+        "local": "Hilfe!",
+        "pronounce": "Hil-feh!"
+      },
+      "phrases": [
+        { "en": "Hello", "local": "Hallo", "pronounce": "Ha-lo" },
+        { "en": "Thank you", "local": "Danke", "pronounce": "Dan-keh" },
+        { "en": "How much?", "local": "Wie viel?", "pronounce": "Vee feel?" },
+        { "en": "Where is…?", "local": "Wo ist…?", "pronounce": "Vo ist...?" },
+        { "en": "Excuse me", "local": "Entschuldigung", "pronounce": "Ent-shool-dee-gung" }
+      ],
+      "taxi": [
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" },
+        { "name": "FREE NOW", "icon": "local-app", "url": "https://www.free-now.com", "deepLink": "freenow://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Buy SIM at airport shops or electronics stores (Telekom, Vodafone, O2)",
+            "📄 ID verification (passport) required by law",
+            "💰 Prepaid SIMs from €10 with data packages",
+            "📶 EU roaming works if you have another EU SIM"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚃 S-Bahn and regional trains connect airports to city centres",
+            "🚌 Lufthansa Express Bus available at Frankfurt airport",
+            "🚕 Taxis are reliable and metered",
+            "💳 Deutschland-Ticket (€49/month) covers most local transport"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💵 Germany still uses a LOT of cash – 'Nur Barzahlung' means cash only",
+            "💳 EC/Girocard preferred over Visa/Mastercard at many places",
+            "🏧 Sparkasse and Volksbank ATMs are widely available",
+            "⚠️ Many restaurants and small shops don't accept credit cards"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Police: 110 | Ambulance/Fire: 112",
+            "📞 112 works across all EU countries, even without SIM",
+            "🏥 Go to 'Notaufnahme' (emergency room) at any hospital",
+            "💊 'Apotheke' (pharmacy) – look for the green cross sign"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Turkey",
+      "code": "TR",
+      "currency": {
+        "code": "TRY",
+        "name": "Turkish Lira",
+        "symbol": "₺",
+        "rate": 32.5
+      },
+      "language": "Turkish",
+      "langCode": "tr",
+      "emergency": {
+        "police": "155",
+        "ambulance": "112",
+        "fire": "110",
+        "tourist": "153"
+      },
+      "helpMe": {
+        "local": "İmdat!",
+        "pronounce": "Eem-daht!"
+      },
+      "phrases": [
+        { "en": "Hello", "local": "Merhaba", "pronounce": "Mer-ha-ba" },
+        { "en": "Thank you", "local": "Teşekkürler", "pronounce": "Teh-shek-kür-ler" },
+        { "en": "How much?", "local": "Ne kadar?", "pronounce": "Neh ka-dar?" },
+        { "en": "Where is…?", "local": "Nerede?", "pronounce": "Neh-reh-deh?" },
+        { "en": "Water", "local": "Su", "pronounce": "Soo" }
+      ],
+      "taxi": [
+        { "name": "BiTaksi", "icon": "local-app", "url": "https://www.bitaksi.com", "deepLink": "bitaksi://" },
+        { "name": "Uber", "icon": "uber", "url": "https://m.uber.com", "deepLink": "uber://" }
+      ],
+      "checklist": [
+        {
+          "id": "sim",
+          "title": "Get a SIM Card",
+          "subtitle": "Stay connected from the start",
+          "tips": [
+            "📱 Turkcell, Vodafone, or Türk Telekom at airport shops",
+            "📄 Passport required; foreign phones must be registered (IMEI)",
+            "⚠️ Unregistered phones get blocked after ~120 days",
+            "💰 Tourist SIM packages from ~₺300 for 20GB"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Airport to City Transport",
+          "subtitle": "Get to your destination safely",
+          "tips": [
+            "🚌 Havaist shuttle buses from Istanbul Airport to major areas",
+            "🚃 Metro M11 connects to city centre",
+            "🚕 Official taxis (turquoise) use meters – ensure it's running",
+            "📱 BiTaksi app for reliable taxi booking"
+          ]
+        },
+        {
+          "id": "payments",
+          "title": "Set Up Payments",
+          "subtitle": "Know how to pay locally",
+          "tips": [
+            "💵 Exchange at airport or PTT (post office) for best rates",
+            "💳 Cards widely accepted in cities",
+            "🏧 Use Garanti, İş, or Yapı Kredi ATMs",
+            "💵 Keep cash for bazaars and street food"
+          ]
+        },
+        {
+          "id": "emergency",
+          "title": "Save Emergency Info",
+          "subtitle": "Be prepared for any situation",
+          "tips": [
+            "🚔 Police: 155 | Ambulance: 112 | Fire: 110",
+            "📞 Tourist Police: 153",
+            "🏥 State hospitals provide emergency care to all",
+            "📲 Download 'AFAD' app for earthquake alerts"
+          ]
+        }
+      ]
+    }
+  ],
+  "userPreferences": {
+    "lastSelectedCountry": null,
+    "checkedItems": {},
+    "theme": "dark",
+    "homeCurrency": "USD"
+  },
+  "travelHistory": []
+}
